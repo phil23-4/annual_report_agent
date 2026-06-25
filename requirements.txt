@@ -1,0 +1,7 @@
+google-genai
+google-adk
+requests
+PyPDF2
+langdetect
+tqdm
+python-dotenv
